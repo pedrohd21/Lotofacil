@@ -28,6 +28,14 @@ O arquivo `Controle_Jogos.xlsx` é a memória do sistema. Não edite suas célul
 
 Utilizam planilhas temporárias e sorteios simulados, sem alterar o controle real.
 
+## Mega-Sena
+
+Para usar a versao da Mega-Sena, coloque o historico completo da Caixa em `Mega-Sena.xlsx` e execute `python mega_sena.py`.
+
+O arquivo precisa ter as colunas `Concurso`, `Data do Sorteio` e seis colunas de dezenas, como `Bola 01` ate `Bola 06`. A versao cria `Controle_Mega_Sena.xlsx` e usa a pasta `backups_mega_sena`.
+
+Ela mantem quatro jogos de seis dezenas entre 01 e 60. Um jogo e descartado ao fazer quadra ou melhor (4, 5 ou 6 acertos), e a reposicao rejeita combinacoes repetidas ou que ja tenham feito quadra no historico. Esse filtro nao aumenta a probabilidade de ganhar; serve apenas para organizacao e acompanhamento.
+
 ## Probabilidade
 
 O filtro histórico e o descarte após 10 acertos não oferecem vantagem matemática em sorteios independentes. Este é um projeto de organização e acompanhamento de resultados.
